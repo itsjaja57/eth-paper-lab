@@ -4,7 +4,7 @@
     "eth": 0.0,
     "entry": null,
     "peak": 1104.82,
-    "lastCandle": 1797043500,
+    "lastCandle": 1797096000,
     "trades": [
       {
         "time": 1792241100000,
@@ -791,8 +791,8 @@
         "fee": 1.6272112529086402
       }
     ],
-    "lastPrice": 1127.27,
-    "lastUpdate": "2026-12-12T02:54:37.952187+00:00",
+    "lastPrice": 1134.42,
+    "lastUpdate": "2026-12-12T17:26:27.697802+00:00",
     "error": null,
     "history": [
       {
@@ -5702,18 +5702,21 @@
       {
         "time": "2026-12-12T02:54:37.952187+00:00",
         "equity": 549.2221
+      },
+      {
+        "time": "2026-12-12T17:26:27.697802+00:00",
+        "equity": 549.2221
       }
     ],
     "positionHigh": null,
-    "lastSellCandle": 1796975100,
-    "warning": "Gap in market observations; skipped uncertain fills"
+    "lastSellCandle": 1796975100
   },
   "hourly": {
-    "cash": 840.1079726056321,
-    "eth": 0.0,
-    "entry": null,
-    "peak": 1107.25,
-    "lastCandle": 1797037200,
+    "cash": 420.05398630281604,
+    "eth": 0.37016051914484227,
+    "entry": 1127.98,
+    "peak": null,
+    "lastCandle": 1797091200,
     "trades": [
       {
         "time": 1792242000000,
@@ -5994,10 +5997,17 @@
         "price": 1107.25,
         "eth": 0.37442887470809766,
         "fee": 2.487518229123247
+      },
+      {
+        "time": 1797044400000,
+        "side": "BUY",
+        "price": 1127.98,
+        "eth": 0.37016051914484227,
+        "fee": 2.520323917816896
       }
     ],
-    "lastPrice": 1126.78,
-    "lastUpdate": "2026-12-12T02:54:38.098310+00:00",
+    "lastPrice": 1135.79,
+    "lastUpdate": "2026-12-12T17:26:27.872017+00:00",
     "error": null,
     "history": [
       {
@@ -10915,17 +10925,21 @@
       {
         "time": "2026-12-12T02:54:38.098310+00:00",
         "equity": 840.108
+      },
+      {
+        "time": "2026-12-12T17:26:27.872017+00:00",
+        "equity": 840.4786
       }
     ],
-    "positionHigh": null,
+    "positionHigh": 1140.0,
     "lastSellCandle": 1796972400
   },
   "five_v3": {
-    "cash": 830.9393487736243,
-    "eth": 0.0,
-    "entry": null,
+    "cash": 623.2045115802182,
+    "eth": 0.1824328345999025,
+    "entry": 1131.86,
     "peak": 1778.73,
-    "lastCandle": 1797043500,
+    "lastCandle": 1797096000,
     "trades": [
       {
         "time": 1792504800000,
@@ -11500,10 +11514,17 @@
         "price": 1127.69,
         "eth": 0.18062048925383078,
         "fee": 1.2221035171599148
+      },
+      {
+        "time": 1797063600000,
+        "side": "BUY",
+        "price": 1131.86,
+        "eth": 0.1824328345999025,
+        "fee": 1.2464090231604363
       }
     ],
-    "lastPrice": 1127.27,
-    "lastUpdate": "2026-12-12T02:54:38.128436+00:00",
+    "lastPrice": 1134.42,
+    "lastUpdate": "2026-12-12T17:26:27.914428+00:00",
     "error": null,
     "history": [
       {
@@ -15697,10 +15718,13 @@
       {
         "time": "2026-12-12T02:54:38.128436+00:00",
         "equity": 830.9393
+      },
+      {
+        "time": "2026-12-12T17:26:27.914428+00:00",
+        "equity": 830.16
       }
     ],
-    "positionHigh": null,
-    "lastSellCandle": 1796867100,
-    "warning": "Gap in market observations; skipped uncertain fills"
+    "positionHigh": 1141.93,
+    "lastSellCandle": 1796867100
   }
 }
